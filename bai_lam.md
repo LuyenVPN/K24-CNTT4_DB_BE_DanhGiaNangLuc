@@ -1,8 +1,8 @@
 # Bài làm CinemaBox – Database + Backend
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+- Họ tên: Đặng Văn Luyện
+- Mã sinh viên: PTIT-HN-181
+- Lớp: CNTT4
 
 ## Pha 1 (không dùng AI)
 
